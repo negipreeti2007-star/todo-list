@@ -1,0 +1,172 @@
+/* 🌷 Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 🌤️ Page Background */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fce7f3, #e0f2fe);
+    font-family: 'Segoe UI', 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 60px;
+}
+
+/* 🧸 Main Container */
+.container {
+    background-color: #fff7ed;
+    width: 360px;
+    padding: 24px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    position: relative;
+}
+
+/* ✨ Cute Doodle Emojis */
+.container::before {
+    content: "✨🌸📝";
+    position: absolute;
+    top: -18px;
+    left: 20px;
+    font-size: 20px;
+}
+
+/* 🧠 Header */
+header h1 {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 6px;
+    color: #7c3aed;
+}
+
+header p {
+    text-align: center;
+    font-size: 13px;
+    color: #6b7280;
+    margin-bottom: 20px;
+}
+
+/* 🖊️ Input Area */
+.todo-input {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+/* ✍️ Input Field */
+#taskInput {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    background-color: #fff;
+    outline: none;
+    font-size: 14px;
+}
+
+#taskInput:focus {
+    border-color: #a78bfa;
+}
+
+/* ➕ Add Button */
+#addTaskBtn {
+    background: linear-gradient(135deg, #a78bfa, #7c3aed);
+    border: none;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+#addTaskBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(124, 58, 237, 0.4);
+}
+.page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 📋 Task List */
+#taskList {
+    margin-top: 15px;
+}
+
+/* 🧾 Task Item */
+#taskList li {
+    background-color: #ffffff;
+    padding: 10px 12px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    list-style: ul;
+    display: flex;
+    justify-content: space-between;
+    align-items: left;
+    font-size: 14px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
+    gap: 10px;
+
+}
+
+.container {
+    width: 145%;
+    max-width: 500px;
+}
+
+
+#taskList input[type="checkbox"] {
+    cursor: pointer;
+    transform: scale(1.2);
+}
+
+#taskList li:hover {
+    transform: scale(1.02);
+}
+
+/* ✅ Completed Task */
+.completed {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+/* ❌ Delete Button */
+.delete-btn {
+    background: none;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.delete-btn:hover {
+    transform: scale(1.2);
+}
+#taskList span {
+    flex: 1;
+    word-break: break-word;
+}
+body::before {
+    content: "✨ 🌸 ☁️ ⭐ 💫";
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-size: 28px;
+    opacity: 0.75;
+}
+.motivation {
+    text-align: left;
+    font-size: 14px;
+    color: #6d28d9;
+    font-weight: 550;
+}
+
+
+
